@@ -1,14 +1,153 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
-    <meta charset="utf-8">
+    <meta charset="utf-8" />
     <title>Change Calculator</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <!-- Write your markup here -->
+    <h1>Change Calculator</h1>
 
-    <!-- Don't forget to add your <script> tag here -->
+    <div class="layout">
+      <div class="left">
+        <div class="box-top-left">
+          <label>Total Amount Due:</label>
+          <br />
+          <input id="total-due" placeholder="$0.00" />
+          <br />
+          <br />
+        </div>
 
+        <div class="box-bottom-left">
+          <br />
+          Return to customer:
+          <button id="calculate" type="button">Calculate</button>
+          <br />
+          $20 <input id="return-20-dollar" placeholder="0" readonly /> <br />
+          $10 <input id="return-10-dollar" placeholder="0" readonly /> <br />
+          $5 <input id="return-5-dollar" placeholder="0" readonly /> <br />
+          $2 <input id="return-2-dollar" placeholder="0" readonly /> <br />
+          $1 <input id="return-1-dollar" placeholder="0" readonly /> <br />
+          ¢25 <input id="return-25-cent" placeholder="0" readonly /> <br />
+          ¢10 <input id="return-10-cent" placeholder="0" readonly /> <br />
+          ¢5 <input id="return-5-cent" placeholder="0" readonly /> <br />
+          ¢1 <input id="return-1-cent" placeholder="0" readonly /> <br />
+        </div>
+      </div>
+
+      <div class="right">
+        <label>Customer has given you:</label>
+        <br />
+        <input id="customer-money" placeholder="$0.00" readonly />
+
+        <div class="dollar-20">
+          <button id="20-dollar-down" type="button">-</button>
+          <span class="denom">$20</span>
+          <button id="20-dollar-up" type="button">+</button>
+          <input
+            id="20-dollar-count"
+            step="1"
+            placeholder="0"
+            value="0"
+            min="0"
+          />
+        </div>
+
+        <div class="dollar-10">
+          <button id="10-dollar-down" type="button">-</button>
+          <span class="denom">$10</span>
+          <button id="10-dollar-up" type="button">+</button>
+          <input
+            id="10-dollar-count"
+            step="1"
+            placeholder="0"
+            value="0"
+            min="0"
+          />
+        </div>
+
+        <div class="dollar-5">
+          <button id="5-dollar-down" type="button">-</button>
+          <span class="denom">$5</span>
+          <button id="5-dollar-up" type="button">+</button>
+          <input
+            id="5-dollar-count"
+            step="1"
+            placeholder="0"
+            value="0"
+            min="0"
+          />
+        </div>
+
+        <div class="dollar-2">
+          <button id="2-dollar-down" type="button">-</button>
+          <span class="denom">$2</span>
+          <button id="2-dollar-up" type="button">+</button>
+          <input
+            id="2-dollar-count"
+            step="1"
+            placeholder="0"
+            value="0"
+            min="0"
+          />
+        </div>
+
+        <div class="dollar-1">
+          <button id="1-dollar-down" type="button">-</button>
+          <span class="denom">$1</span>
+          <button id="1-dollar-up" type="button">+</button>
+          <input
+            id="1-dollar-count"
+            step="1"
+            placeholder="0"
+            value="0"
+            min="0"
+          />
+        </div>
+
+        <div class="cent-25">
+          <button id="25-cent-down" type="button">-</button>
+          <span class="denom">¢25</span>
+          <button id="25-cent-up" type="button">+</button>
+          <input
+            id="25-cent-count"
+            step="1"
+            placeholder="0"
+            value="0"
+            min="0"
+          />
+        </div>
+
+        <div class="cent-10">
+          <button id="10-cent-down" type="button">-</button>
+          <span class="denom">¢10</span>
+          <button id="10-cent-up" type="button">+</button>
+          <input
+            id="10-cent-count"
+            step="1"
+            placeholder="0"
+            value="0"
+            min="0"
+          />
+        </div>
+
+        <div class="cent-5">
+          <button id="5-cent-down" type="button">-</button>
+          <span class="denom">¢5</span>
+          <button id="5-cent-up" type="button">+</button>
+          <input id="5-cent-count" step="1" placeholder="0" value="0" min="0" />
+        </div>
+
+        <div class="cent-1">
+          <button id="1-cent-down" type="button">-</button>
+          <span class="denom">¢1</span>
+          <button id="1-cent-up" type="button">+</button>
+          <input id="1-cent-count" step="1" placeholder="0" min="0" />
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js" charset="utf-8"></script>
   </body>
 </html>
